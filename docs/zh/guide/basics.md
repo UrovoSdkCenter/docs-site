@@ -89,3 +89,4 @@
 - [扫码开发](/zh/scanning/)
 - [RFID 开发](/zh/rfid/)
 - [贴标机开发](/zh/label-printer/k388pro/)
+- [USDK](/zh/usdk/)

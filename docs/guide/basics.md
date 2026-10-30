@@ -89,3 +89,4 @@ Continue with the guide that matches your product:
 - [Scanning development](/scanning/)
 - [RFID development](/rfid/)
 - [Label printer development](/label-printer/k388pro/)
+- [USDK](/usdk/)

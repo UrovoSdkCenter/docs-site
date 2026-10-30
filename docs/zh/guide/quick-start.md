@@ -21,6 +21,7 @@
 - 扫码 → [扫码开发](/zh/scanning/)
 - RFID → [RFID 开发](/zh/rfid/)
 - 贴标机 → [贴标机开发](/zh/label-printer/k388pro/)
+- 设备 Facade → [USDK](/zh/usdk/)
 :::
 
 ## 接入步骤
@@ -89,3 +90,4 @@ dependencies {
 - [RFID 开发](/zh/rfid/)：RFID 盘点与读写
 - [Cradle 开发](/zh/cradle/)：SP35 底座解锁与控制
 - [贴标机开发](/zh/label-printer/k388pro/)：K388Pro 本机 + 蓝牙统一打印
+- [USDK](/zh/usdk/)：设备信息、控制、Wi‑Fi、蓝牙、APN、Kiosk 等 Facade

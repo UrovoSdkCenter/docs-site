@@ -58,6 +58,14 @@ const enSidebar = [
           { text: 'API Reference', link: '/label-printer/k388pro/' },
           { text: 'Download & Demo', link: '/label-printer/k388pro/download' }
         ]
+      },
+      {
+        text: 'USDK',
+        collapsed: true,
+        items: [
+          { text: 'API Reference', link: '/usdk/' },
+          { text: 'Download & Demo', link: '/usdk/download' }
+        ]
       }
     ]
   }
@@ -116,6 +124,14 @@ const zhSidebar = [
         items: [
           { text: 'API 参考', link: '/zh/label-printer/k388pro/' },
           { text: '下载和 Demo', link: '/zh/label-printer/k388pro/download' }
+        ]
+      },
+      {
+        text: 'USDK',
+        collapsed: true,
+        items: [
+          { text: 'API 参考', link: '/zh/usdk/' },
+          { text: '下载和 Demo', link: '/zh/usdk/download' }
         ]
       }
     ]

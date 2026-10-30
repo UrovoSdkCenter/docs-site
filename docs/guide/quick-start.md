@@ -21,6 +21,7 @@ Docs on this site are organized by capability. Pick the package that matches you
 - Scanning → [Scanning development](/scanning/)
 - RFID → [RFID development](/rfid/)
 - Label printers → [Label printer development](/label-printer/k388pro/)
+- Device facade → [USDK](/usdk/)
 :::
 
 ## Integration steps
@@ -89,3 +90,4 @@ If initialization fails or the Demo does not run, check the product FAQ first, a
 - [RFID development](/rfid/): inventory and tag operations
 - [Cradle Development](/cradle/): SP35 cradle unlock and control
 - [Label printer development](/label-printer/k388pro/): K388Pro Local + BLE printing
+- [USDK](/usdk/): device info, control, Wi‑Fi, Bluetooth, APN, kiosk, and related facades

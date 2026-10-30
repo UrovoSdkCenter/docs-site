@@ -26,7 +26,9 @@ const API_TO_DOWNLOAD: Array<{ test: RegExp; download: string }> = [
   {
     test: /^\/label-printer\/k388pro\/?$/,
     download: '/label-printer/k388pro/download'
-  }
+  },
+  { test: /^\/zh\/usdk\/?$/, download: '/zh/usdk/download' },
+  { test: /^\/usdk\/?$/, download: '/usdk/download' }
 ]
 
 const GUIDE_TEXTS = new Set([
